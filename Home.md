@@ -1,5 +1,5 @@
-
-<img width="1024" height="572" alt="image" src="https://github.com/user-attachments/assets/b5d72906-dc66-4a34-99e5-81d23afe5cb4" />
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/a72956ac-2757-4a01-b010-3a76fbe35f32" />
-
+background = #FAF3DD text = #3D3D3D
+Menu = #DB742B
+bouton-Menu = #FAF3DD avec text = #3D3D3D (active = #502314 avec text = #FAF3DD)
+Foot = #198737 text = #3D3D3D
 
