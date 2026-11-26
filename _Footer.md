@@ -1,4 +1,4 @@
-- [ ] Favicom (1,25%)
+- [x] Favicom (1,25%)
 - [ ] meta description (1,25%)
 - [ ] Liens (2,5%)
 - [ ] Commentarisation (5%)
