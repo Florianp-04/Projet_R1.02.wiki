@@ -1,0 +1,7 @@
+- [ ] Favicom (1,25%)
+- [ ] meta description (1,25%)
+- [ ] Liens (2,5%)
+- [ ] Commentarisation (5%)
+- [ ] Référencement (10%)
+- [ ] Compression des images + minification CSS (2,5%)
+- [ ] validation W3C (7,5%)
